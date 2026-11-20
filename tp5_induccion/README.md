@@ -6,6 +6,10 @@ La experiencia no pudo realizarse porque la clase se canceló por un problema ex
 indicación del docente se entrega la parte teórica, y la parte práctica queda planteada sin valores
 numéricos. **El informe no contiene mediciones.**
 
+`tp5_induccion_ENTREGA.ipynb` es una copia para mandar por mail. A diferencia de los otros TPs, acá
+no hay fotos ni archivos externos (no se hizo experiencia), así que el notebook de trabajo ya es
+autocontenido — la copia es solo para mantener la misma convención de nombres.
+
 ## Estructura
 
 1. **Objetivo**
