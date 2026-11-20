@@ -14,9 +14,8 @@ numéricos. **El informe no contiene mediciones.**
    chica de $N_s$ vueltas y radio $b$ en el centro de una bobina grande de $N$ vueltas y radio $r$
    con corriente alterna ($\varepsilon = k\sin(\omega t)$, con
    $k = \mu_0 N N_s I_0\,\pi b^2\,\omega / 2r$), gráfico de la corriente y la fem en función del
-   tiempo (desfasaje de 90°), análisis de las aproximaciones (campo uniforme contra el campo
-   exacto con integrales elípticas, y radio promedio contra radio efectivo) y dependencia de $k$
-   con la frecuencia
+   tiempo (desfasaje de 90°), análisis de las aproximaciones (campo uniforme, de forma cualitativa
+   ya que $b\ll r$; y radio promedio contra radio efectivo) y dependencia de $k$ con la frecuencia
 4. **Procedimiento previsto**
 5. **Resultados esperados**
 6. **Conclusiones**
